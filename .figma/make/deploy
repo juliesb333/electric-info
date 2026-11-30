@@ -1,8 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-[[ -f "certpath/index.html" ]] || {
-  echo "Expected static site entry at certpath/index.html" >&2
+PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+cd "$PROJECT_ROOT"
+
+[[ -f "docs/certpath/index.html" ]] || {
+  echo "Expected static site entry at docs/certpath/index.html" >&2
   exit 1
 }
-figma make deploy --build-dir "certpath"
+figma make deploy --build-dir "docs"
