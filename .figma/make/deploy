@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+python3 generate_pages.py
+[[ -d "docs" ]] || {
+  echo "Expected build output at docs" >&2
+  exit 1
+}
+figma make deploy --build-dir "docs"
