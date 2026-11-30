@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://juliesb333.github.io/electric-info/certpath/data/certifications.schema.json",
+  "title": "CertPath certification catalog",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "dataset",
+    "verificationStatuses",
+    "categories",
+    "certifications"
+  ],
+  "properties": {
+    "schemaVersion": { "type": "string" },
+    "dataset": {
+      "type": "object",
+      "required": ["name", "language", "recordCount", "legacySource"]
+    },
+    "verificationStatuses": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "icon", "available"]
+      }
+    },
+    "certifications": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/certification" }
+    }
+  },
+  "$defs": {
+    "nullableString": { "type": ["string", "null"] },
+    "certification": {
+      "type": "object",
+      "required": [
+        "id",
+        "names",
+        "officialQualificationCode",
+        "classification",
+        "qualification",
+        "status",
+        "administeringOrganization",
+        "eligibilityRequirements",
+        "examination",
+        "fees",
+        "examinationSchedules",
+        "passRatesByYear",
+        "academicCreditRecognition",
+        "relatedAcademicMajors",
+        "officialSourceUrls",
+        "sourcePublicationDates",
+        "lastVerifiedDate",
+        "legacy",
+        "verification"
+      ],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "names": {
+          "type": "object",
+          "required": ["ko", "en"],
+          "properties": {
+            "ko": { "type": "string", "minLength": 1 },
+            "en": { "$ref": "#/$defs/nullableString" }
+          }
+        },
+        "officialQualificationCode": { "$ref": "#/$defs/nullableString" },
+        "classification": {
+          "type": "object",
+          "required": [
+            "category",
+            "subcategory",
+            "legacyJobClassificationNumber"
+          ],
+          "properties": {
+            "category": { "type": "string" },
+            "subcategory": { "type": "string" },
+            "legacyJobClassificationNumber": { "type": "string" }
+          }
+        },
+        "qualification": {
+          "type": "object",
+          "required": ["type", "grade"],
+          "properties": {
+            "type": { "$ref": "#/$defs/nullableString" },
+            "grade": { "$ref": "#/$defs/nullableString" }
+          }
+        },
+        "status": {
+          "enum": ["active", "discontinued", "unknown"]
+        },
+        "administeringOrganization": { "$ref": "#/$defs/nullableString" },
+        "eligibilityRequirements": { "type": ["object", "array", "string", "null"] },
+        "examination": {
+          "type": "object",
+          "required": ["written", "practical"],
+          "properties": {
+            "written": { "$ref": "#/$defs/examinationPart" },
+            "practical": { "$ref": "#/$defs/examinationPart" }
+          }
+        },
+        "fees": {
+          "type": "object",
+          "required": ["currency", "written", "practical"],
+          "properties": {
+            "currency": { "type": "string" },
+            "written": { "type": ["number", "null"] },
+            "practical": { "type": ["number", "null"] }
+          }
+        },
+        "examinationSchedules": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "object",
+            "properties": {
+              "year": { "type": "integer" },
+              "round": { "type": ["string", "integer"] },
+              "applicationStart": { "$ref": "#/$defs/nullableString" },
+              "applicationEnd": { "$ref": "#/$defs/nullableString" },
+              "writtenExamDate": { "$ref": "#/$defs/nullableString" },
+              "practicalExamDate": { "$ref": "#/$defs/nullableString" }
+            }
+          }
+        },
+        "passRatesByYear": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "object",
+            "required": ["year"],
+            "properties": {
+              "year": { "type": "integer" },
+              "writtenApplicants": { "type": ["integer", "null"] },
+              "writtenPassers": { "type": ["integer", "null"] },
+              "writtenPassRate": { "type": ["number", "null"] },
+              "practicalApplicants": { "type": ["integer", "null"] },
+              "practicalPassers": { "type": ["integer", "null"] },
+              "practicalPassRate": { "type": ["number", "null"] }
+            }
+          }
+        },
+        "academicCreditRecognition": {
+          "type": "object",
+          "required": ["legacyValues", "currentOfficial"],
+          "properties": {
+            "legacyValues": {
+              "type": ["object", "null"],
+              "properties": {
+                "associateDegree": { "type": ["integer", "null"] },
+                "bachelorDegree": { "type": ["integer", "null"] },
+                "unit": { "type": "string" },
+                "sourceId": { "type": "string" },
+                "verificationStatus": { "const": "legacy_unverified" }
+              }
+            },
+            "currentOfficial": { "type": ["object", "null"] }
+          }
+        },
+        "relatedAcademicMajors": { "type": ["array", "null"] },
+        "officialSourceUrls": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "object",
+            "required": ["label", "url"],
+            "properties": {
+              "label": { "type": "string" },
+              "url": { "type": "string", "format": "uri" },
+              "sourceType": { "$ref": "#/$defs/nullableString" }
+            }
+          }
+        },
+        "sourcePublicationDates": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "object",
+            "required": ["sourceUrl", "publishedDate"],
+            "properties": {
+              "sourceUrl": { "type": "string", "format": "uri" },
+              "publishedDate": { "type": "string", "format": "date" }
+            }
+          }
+        },
+        "lastVerifiedDate": { "$ref": "#/$defs/nullableString" },
+        "legacy": { "type": "object" },
+        "verification": {
+          "type": "object",
+          "required": ["overall", "fields"]
+        }
+      }
+    },
+    "examinationPart": {
+      "type": "object",
+      "required": ["subjects", "method"],
+      "properties": {
+        "subjects": {
+          "type": ["array", "null"],
+          "items": { "type": "string" }
+        },
+        "method": { "$ref": "#/$defs/nullableString" }
+      }
+    }
+  }
+}

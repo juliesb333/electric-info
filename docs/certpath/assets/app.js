@@ -1,5 +1,31 @@
 (function () {
-  const data = window.CERTPATH_DATA;
+  const dataset = window.CERTPATH_DATASET;
+  if (!dataset || !Array.isArray(dataset.certifications)) {
+    throw new Error("CertPath certification dataset is unavailable.");
+  }
+  const data = {
+    categories: dataset.categories,
+    certifications: dataset.certifications.map(cert => {
+      const legacyCredits = cert.academicCreditRecognition?.legacyValues;
+      return {
+        id: cert.id,
+        name: cert.names.ko,
+        nameEn: cert.names.en,
+        officialQualificationCode: cert.officialQualificationCode,
+        category: cert.classification.category,
+        field: cert.classification.subcategory,
+        jobClassificationNumber: cert.classification.legacyJobClassificationNumber,
+        type: cert.qualification.type,
+        status: cert.status,
+        juniorCredit: legacyCredits?.associateDegree ?? null,
+        bachelorCredit: legacyCredits?.bachelorDegree ?? null,
+        creditVerificationStatus: legacyCredits?.verificationStatus ?? "not_verified",
+        legacyUrl: cert.legacy.url,
+        featured: Boolean(cert.featured)
+      };
+    })
+  };
+  window.CERTPATH_DATA = data;
   const iconPaths = {
     search: '<circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path>',
     bolt: '<path d="M13 2 4.5 13H11l-1 9L19.5 11H13l0-9Z"></path>',
@@ -53,7 +79,7 @@
 
   const footer = document.querySelector("[data-footer]");
   if (footer) {
-    footer.innerHTML = '<div class="footer-inner"><div class="footer-brand"><a class="logo logo-light" href="' + base + '/index.html"><span class="logo-mark">' + icon("check") + '</span><span>CertPath</span></a><p>자격증 선택에 필요한 정보를 더 쉽고 명확하게.</p><p class="source-note">제공 정보는 참고용이며, 원서 접수 전 반드시 공식 기관의 최신 공고를 확인하세요.</p></div><div class="footer-links"><div><strong>서비스</strong><a href="' + base + '/index.html#about">서비스 소개</a><a href="' + base + '/explorer.html">자격증 탐색</a><a href="' + base + '/comparison.html">자격증 비교</a></div><div><strong>안내</strong><a href="#privacy">개인정보처리방침</a><a href="#terms">이용약관</a><a href="mailto:hello@example.com">문의하기</a><a href="' + base + '/certifications/electric-engineer.html#sources">정보 출처</a></div></div></div><div class="footer-bottom"><span>© 2026 CertPath. 임시 브랜드명입니다.</span><span>정보 최종 검증은 공식 기관에서 확인해 주세요.</span></div>';
+    footer.innerHTML = '<div class="footer-inner"><div class="footer-brand"><a class="logo logo-light" href="' + base + '/index.html"><span class="logo-mark">' + icon("check") + '</span><span>CertPath</span></a><p>자격증 선택에 필요한 정보를 더 쉽고 명확하게.</p><p class="source-note">제공 정보는 참고용이며, 원서 접수 전 반드시 공식 기관의 최신 공고를 확인하세요.</p></div><div class="footer-links"><div><strong>서비스</strong><a href="' + base + '/index.html#about">서비스 소개</a><a href="' + base + '/explorer.html">자격증 탐색</a><a href="' + base + '/comparison.html">자격증 비교</a></div><div><strong>안내</strong><a href="#privacy">개인정보처리방침</a><a href="#terms">이용약관</a><a href="mailto:hello@example.com">문의하기</a><a href="' + base + '/certifications/jeongi-gisa.html#sources">정보 출처</a></div></div></div><div class="footer-bottom"><span>© 2026 CertPath. 임시 브랜드명입니다.</span><span>정보 최종 검증은 공식 기관에서 확인해 주세요.</span></div>';
   }
 
   function getComparison() {
@@ -79,12 +105,13 @@
   };
   window.getComparison = getComparison;
   window.certDetailUrl = function (cert) {
-    return cert.id === "jeongi-gisa" ? base + "/certifications/electric-engineer.html" : base + "/explorer.html?query=" + encodeURIComponent(cert.name);
+    return base + "/certifications/" + encodeURIComponent(cert.id) + ".html";
   };
 
   window.renderCertCard = function (cert) {
     const selected = getComparison().includes(cert.id);
-    return '<article class="cert-card"><div class="cert-card-top"><div><span class="eyebrow">' + cert.category + ' · ' + cert.field + '</span><h3>' + cert.name + '</h3></div><span class="type-badge">' + cert.type + '</span></div><div class="cert-meta"><span>' + (cert.status === "active" ? '<i class="status-dot"></i>시행 중' : '<i class="status-dot muted"></i>폐지') + '</span><span>학점 인정 정보 있음</span></div><div class="cert-actions"><a class="button button-secondary" href="' + window.certDetailUrl(cert) + '">상세 정보</a><button class="button button-ghost compare-button ' + (selected ? "selected" : "") + '" type="button" data-compare="' + cert.id + '">' + icon(selected ? "check" : "compare") + (selected ? "비교에 담김" : "비교에 담기") + '</button></div></article>';
+    const creditLabel = cert.creditVerificationStatus === "legacy_unverified" ? "기존 학점 자료 · 미검증" : "학점 정보 확인 필요";
+    return '<article class="cert-card"><div class="cert-card-top"><div><span class="eyebrow">' + cert.category + ' · ' + cert.field + '</span><h3>' + cert.name + '</h3></div><span class="type-badge">' + cert.type + '</span></div><div class="cert-meta"><span>' + (cert.status === "active" ? '<i class="status-dot"></i>시행 중' : '<i class="status-dot muted"></i>폐지') + '</span><span>' + creditLabel + '</span></div><div class="cert-actions"><a class="button button-secondary" href="' + window.certDetailUrl(cert) + '">상세 정보</a><button class="button button-ghost compare-button ' + (selected ? "selected" : "") + '" type="button" data-compare="' + cert.id + '">' + icon(selected ? "check" : "compare") + (selected ? "비교에 담김" : "비교에 담기") + '</button></div></article>';
   };
 
   document.addEventListener("click", event => {

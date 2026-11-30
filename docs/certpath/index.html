@@ -78,7 +78,8 @@
     const categoryGrid = document.querySelector("#category-grid");
     categoryGrid.innerHTML = categories.map(category => {
       const href = category.available ? `explorer.html?category=${category.id}` : "explorer.html?category=" + category.id;
-      return `<a class="category-card ${category.available ? "available" : "disabled"}" href="${href}"><span class="category-icon">${icon(category.icon)}</span><span><strong>${category.name}</strong><small>${category.available ? "12개 자료 확인" : "자료 준비 중"}</small></span></a>`;
+      const count = certifications.filter(cert => cert.category === category.name).length;
+      return `<a class="category-card ${category.available ? "available" : "disabled"}" href="${href}"><span class="category-icon">${icon(category.icon)}</span><span><strong>${category.name}</strong><small>${category.available ? `${count}개 기존 자료` : "자료 준비 중"}</small></span></a>`;
     }).join("");
     function renderHomeCards() {
       document.querySelector("#recommended-grid").innerHTML = certifications.filter(c => c.featured).map(renderCertCard).join("");

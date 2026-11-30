@@ -61,13 +61,15 @@
       const categories = checked("category");
       const types = checked("type");
       const statuses = checked("status");
+      const wantsCredit = checked("credit").includes("yes");
       const wantsUnavailable = categories.includes("unavailable");
       let results = window.CERTPATH_DATA.certifications.filter(cert => {
-        const matchesQuery = !query || [cert.name, cert.category, cert.field, cert.type].some(value => value.toLowerCase().includes(query));
+        const matchesQuery = !query || [cert.name, cert.nameEn, cert.officialQualificationCode, cert.category, cert.field, cert.type].filter(Boolean).some(value => value.toLowerCase().includes(query));
         const matchesCategory = !categories.length || (categories.includes("electric") && cert.category === "전기·전자");
         const matchesType = !types.length || types.includes(cert.type);
         const matchesStatus = !statuses.length || statuses.includes(cert.status);
-        return matchesQuery && matchesCategory && matchesType && matchesStatus && !wantsUnavailable;
+        const matchesCredit = !wantsCredit || cert.creditVerificationStatus === "legacy_unverified";
+        return matchesQuery && matchesCategory && matchesType && matchesStatus && matchesCredit && !wantsUnavailable;
       });
       if (document.querySelector("#sort").value === "name") results.sort((a,b) => a.name.localeCompare(b.name, "ko"));
       else results.sort((a,b) => a.type.localeCompare(b.type, "ko"));

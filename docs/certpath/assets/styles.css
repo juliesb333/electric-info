@@ -145,9 +145,9 @@ svg { display: block; }
 .filter-header strong { font-size: 17px; }
 .clear-button { padding: 4px; color: var(--primary); background: none; border: 0; font-size: 13px; font-weight: 700; cursor: pointer; }
 .close-filter { display: none; }
-fieldset.filter-group { min-inline-size: 0; margin: 0; padding: 16px 0; border: 0; }
+fieldset.filter-group { min-inline-size: 0; margin: 0 2px; padding: 18px 0; border-width: 0; border-style: solid; }
 fieldset.filter-group + fieldset.filter-group { border-top: 1px solid var(--border); }
-fieldset.filter-group legend, .filter-title { float: none; display: block; width: 100%; min-width: 0; margin: 0 0 8px; padding: 0; color: #334155; border: 0; font-size: 13px; font-weight: 750; line-height: 1.5; }
+fieldset.filter-group legend, .filter-title { float: none; display: block; width: 100%; min-width: 0; margin: 0 0 8px; padding: 0 2px; color: #334155; border-width: 0; border-style: none; font-size: 13px; font-weight: 750; line-height: 1.5; }
 .check-row { min-width: 0; min-height: 40px; display: flex; align-items: center; gap: 10px; padding: 3px 0; color: #475569; font-size: 14px; line-height: 1.45; cursor: pointer; }
 .check-row input { width: 17px; height: 17px; flex: 0 0 17px; margin: 0; accent-color: var(--primary); }
 .filter-note { display: block; margin: 8px 0 0; padding: 0; color: #94a3b8; font-size: 11px; line-height: 1.6; word-break: keep-all; }

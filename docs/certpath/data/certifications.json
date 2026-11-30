@@ -1,0 +1,2918 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": {
+    "name": "CertPath certification catalog",
+    "language": "ko-KR",
+    "recordCount": 33,
+    "legacySource": {
+      "id": "legacy_electric_certificates_csv",
+      "path": "electric_certificates.csv",
+      "publicationDate": null,
+      "verificationStatus": "legacy_unverified"
+    }
+  },
+  "verificationStatuses": {
+    "verified_official": "공식 출처로 검증됨",
+    "legacy_source": "기존 저장소 자료에서 이관됨",
+    "legacy_unverified": "기존 값이며 최신 공식 검증 전",
+    "derived_from_legacy_name": "기존 명칭에서 파생됨",
+    "not_verified": "공식 정보 확인 필요",
+    "not_available": "제공된 정보 없음"
+  },
+  "categories": [
+    {
+      "id": "electric",
+      "name": "전기·전자",
+      "icon": "bolt",
+      "available": true
+    },
+    {
+      "id": "it",
+      "name": "IT·정보통신",
+      "icon": "code",
+      "available": false
+    },
+    {
+      "id": "business",
+      "name": "경영·회계",
+      "icon": "chart",
+      "available": false
+    },
+    {
+      "id": "construction",
+      "name": "건축·토목",
+      "icon": "building",
+      "available": false
+    },
+    {
+      "id": "safety",
+      "name": "안전·환경",
+      "icon": "shield",
+      "available": false
+    },
+    {
+      "id": "mechanical",
+      "name": "기계·자동차",
+      "icon": "settings",
+      "available": false
+    },
+    {
+      "id": "data",
+      "name": "데이터·분석",
+      "icon": "database",
+      "available": false
+    },
+    {
+      "id": "trade",
+      "name": "무역·물류",
+      "icon": "truck",
+      "available": false
+    },
+    {
+      "id": "other",
+      "name": "기타",
+      "icon": "grid",
+      "available": false
+    }
+  ],
+  "certifications": [
+    {
+      "id": "jeongi-eungyong-gisulsa",
+      "names": {
+        "ko": "전기응용기술사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기일반",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "기술사",
+        "grade": "기술사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 45,
+          "bachelorDegree": 45,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 2,
+        "url": "../jeongi-eungyong-gisulsa.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeongi-gineungjang",
+      "names": {
+        "ko": "전기기능장",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기일반",
+        "legacyJobClassificationNumber": "02"
+      },
+      "qualification": {
+        "type": "기능장",
+        "grade": "기능장"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 30,
+          "bachelorDegree": 39,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 3,
+        "url": "../jeongi-gineungjang.html",
+        "jobClassificationNumber": "02"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeongi-gisa",
+      "names": {
+        "ko": "전기기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기일반",
+        "legacyJobClassificationNumber": "02"
+      },
+      "qualification": {
+        "type": "기사",
+        "grade": "기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 20,
+          "bachelorDegree": 30,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 4,
+        "url": "../jeongi-gisa.html",
+        "jobClassificationNumber": "02"
+      },
+      "featured": true,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeongi-gongsa-gisa",
+      "names": {
+        "ko": "전기공사기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기일반",
+        "legacyJobClassificationNumber": "02"
+      },
+      "qualification": {
+        "type": "기사",
+        "grade": "기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 20,
+          "bachelorDegree": 30,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 5,
+        "url": "../jeongi-gongsa-gisa.html",
+        "jobClassificationNumber": "02"
+      },
+      "featured": true,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeongi-sanup-gisa",
+      "names": {
+        "ko": "전기산업기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기일반",
+        "legacyJobClassificationNumber": "02"
+      },
+      "qualification": {
+        "type": "산업기사",
+        "grade": "산업기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 16,
+          "bachelorDegree": 24,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 6,
+        "url": "../jeongi-sanup-gisa.html",
+        "jobClassificationNumber": "02"
+      },
+      "featured": true,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeongi-gongsa-sanup-gisa",
+      "names": {
+        "ko": "전기공사산업기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기일반",
+        "legacyJobClassificationNumber": "02"
+      },
+      "qualification": {
+        "type": "산업기사",
+        "grade": "산업기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 16,
+          "bachelorDegree": 24,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 7,
+        "url": "../jeongi-gongsa-sanup-gisa.html",
+        "jobClassificationNumber": "02"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeongiseolbi-balsongbaejun-gisulsa",
+      "names": {
+        "ko": "발송배전기술사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기설비",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "기술사",
+        "grade": "기술사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 45,
+          "bachelorDegree": 45,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 8,
+        "url": "../jeongiseolbi-balsongbaejun-gisulsa.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeongiseolbi-architecture-elec-facility",
+      "names": {
+        "ko": "건축전기설비기술사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기설비",
+        "legacyJobClassificationNumber": "02"
+      },
+      "qualification": {
+        "type": "기술사",
+        "grade": "기술사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 45,
+          "bachelorDegree": 45,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 9,
+        "url": "../jeongiseolbi-architecture-elec-facility.html",
+        "jobClassificationNumber": "02"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeongiseolbi-railway-elec-tech",
+      "names": {
+        "ko": "전기철도기술사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기설비",
+        "legacyJobClassificationNumber": "03"
+      },
+      "qualification": {
+        "type": "기술사",
+        "grade": "기술사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 45,
+          "bachelorDegree": 45,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 10,
+        "url": "../jeongiseolbi-railway-elec-tech.html",
+        "jobClassificationNumber": "03"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeongiseolbi-railway-elec-gisa",
+      "names": {
+        "ko": "전기철도기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기설비",
+        "legacyJobClassificationNumber": "03"
+      },
+      "qualification": {
+        "type": "기사",
+        "grade": "기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 20,
+          "bachelorDegree": 30,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 11,
+        "url": "../jeongiseolbi-railway-elec-gisa.html",
+        "jobClassificationNumber": "03"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeongiseolbi-railway-elec-sanup",
+      "names": {
+        "ko": "전기철도산업기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기설비",
+        "legacyJobClassificationNumber": "03"
+      },
+      "qualification": {
+        "type": "산업기사",
+        "grade": "산업기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 16,
+          "bachelorDegree": 24,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 12,
+        "url": "../jeongiseolbi-railway-elec-sanup.html",
+        "jobClassificationNumber": "03"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeongiseolbi-rail-signal-tech",
+      "names": {
+        "ko": "철도신호기술사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기설비",
+        "legacyJobClassificationNumber": "04"
+      },
+      "qualification": {
+        "type": "기술사",
+        "grade": "기술사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 45,
+          "bachelorDegree": 45,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 13,
+        "url": "../jeongiseolbi-rail-signal-tech.html",
+        "jobClassificationNumber": "04"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeongiseolbi-rail-signal-gisa",
+      "names": {
+        "ko": "철도신호기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기설비",
+        "legacyJobClassificationNumber": "04"
+      },
+      "qualification": {
+        "type": "기사",
+        "grade": "기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 20,
+          "bachelorDegree": 30,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 14,
+        "url": "../jeongiseolbi-rail-signal-gisa.html",
+        "jobClassificationNumber": "04"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeongiseolbi-rail-signal-sanup",
+      "names": {
+        "ko": "철도신호산업기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기설비",
+        "legacyJobClassificationNumber": "04"
+      },
+      "qualification": {
+        "type": "산업기사",
+        "grade": "산업기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 16,
+          "bachelorDegree": 24,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 15,
+        "url": "../jeongiseolbi-rail-signal-sanup.html",
+        "jobClassificationNumber": "04"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeongiseolbi-elevator-gisa",
+      "names": {
+        "ko": "승강기기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기설비",
+        "legacyJobClassificationNumber": "05"
+      },
+      "qualification": {
+        "type": "기사",
+        "grade": "기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 20,
+          "bachelorDegree": 30,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 16,
+        "url": "../jeongiseolbi-elevator-gisa.html",
+        "jobClassificationNumber": "05"
+      },
+      "featured": true,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeongiseolbi-elevator-sanup",
+      "names": {
+        "ko": "승강기산업기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전기설비",
+        "legacyJobClassificationNumber": "05"
+      },
+      "qualification": {
+        "type": "산업기사",
+        "grade": "산업기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 16,
+          "bachelorDegree": 24,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 17,
+        "url": "../jeongiseolbi-elevator-sanup.html",
+        "jobClassificationNumber": "05"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeonjailban-elec-application-tech",
+      "names": {
+        "ko": "전자응용기술사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전자일반",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "기술사",
+        "grade": "기술사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 45,
+          "bachelorDegree": 45,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 18,
+        "url": "../jeonjailban-elec-application-tech.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeonjailban-elec-gisa",
+      "names": {
+        "ko": "전자기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전자일반",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "기사",
+        "grade": "기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 20,
+          "bachelorDegree": 30,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 19,
+        "url": "../jeonjailban-elec-gisa.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeonjailban-elec-sanup",
+      "names": {
+        "ko": "전자산업기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전자일반",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "산업기사",
+        "grade": "산업기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 16,
+          "bachelorDegree": 24,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 20,
+        "url": "../jeonjailban-elec-sanup.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeonjailban-3d-printer-sanup",
+      "names": {
+        "ko": "3D프린터개발산업기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전자일반",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "산업기사",
+        "grade": "산업기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 16,
+          "bachelorDegree": 24,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 21,
+        "url": "../jeonjailban-3d-printer-sanup.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeonjailban-robot-structure-gisa",
+      "names": {
+        "ko": "로봇기구개발기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전자일반",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "기사",
+        "grade": "기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 20,
+          "bachelorDegree": 30,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 22,
+        "url": "../jeonjailban-robot-structure-gisa.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeonjailban-robot-software-gisa",
+      "names": {
+        "ko": "로봇소프트웨어개발기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전자일반",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "기사",
+        "grade": "기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 20,
+          "bachelorDegree": 30,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 23,
+        "url": "../jeonjailban-robot-software-gisa.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeonjailban-robot-hardware-gisa",
+      "names": {
+        "ko": "로봇하드웨어개발기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전자일반",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "기사",
+        "grade": "기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 20,
+          "bachelorDegree": 30,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 24,
+        "url": "../jeonjailban-robot-hardware-gisa.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeonjailban-industrial-measure-tech",
+      "names": {
+        "ko": "산업계측제어기술사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전자일반",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "기술사",
+        "grade": "기술사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 45,
+          "bachelorDegree": 45,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 25,
+        "url": "../jeonjailban-industrial-measure-tech.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeonjailban-industrial-measure-gisa",
+      "names": {
+        "ko": "공업계측제어기사(폐지)",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전자일반",
+        "legacyJobClassificationNumber": "02"
+      },
+      "qualification": {
+        "type": "기사",
+        "grade": "기사"
+      },
+      "status": "discontinued",
+      "statusNotes": "원본 명칭에 폐지 표시",
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 20,
+          "bachelorDegree": 30,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 26,
+        "url": "../jeonjailban-industrial-measure-gisa.html",
+        "jobClassificationNumber": "02"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeonjailban-industrial-measure-sanup",
+      "names": {
+        "ko": "공업계측제어산업기사(폐지)",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전자일반",
+        "legacyJobClassificationNumber": "02"
+      },
+      "qualification": {
+        "type": "산업기사",
+        "grade": "산업기사"
+      },
+      "status": "discontinued",
+      "statusNotes": "원본 명칭에 폐지 표시",
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 16,
+          "bachelorDegree": 24,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 27,
+        "url": "../jeonjailban-industrial-measure-sanup.html",
+        "jobClassificationNumber": "02"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "bandoche-design-gisa",
+      "names": {
+        "ko": "반도체설계기사(폐지)",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "반도체",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "기사",
+        "grade": "기사"
+      },
+      "status": "discontinued",
+      "statusNotes": "원본 명칭에 폐지 표시",
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 20,
+          "bachelorDegree": 30,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 28,
+        "url": "../bandoche-design-gisa.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "bandoche-design-sanup",
+      "names": {
+        "ko": "반도체설계산업기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "반도체",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "산업기사",
+        "grade": "산업기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 16,
+          "bachelorDegree": 24,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 29,
+        "url": "../bandoche-design-sanup.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "jeonjagigi-master",
+      "names": {
+        "ko": "전자기능장",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "전자기기",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "기능장",
+        "grade": "기능장"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 30,
+          "bachelorDegree": 39,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 30,
+        "url": "../jeonjagigi-master.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "gwanghak-gisa",
+      "names": {
+        "ko": "광학기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "광학",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "기사",
+        "grade": "기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 20,
+          "bachelorDegree": 30,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 31,
+        "url": "../gwanghak-gisa.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "gwanghak-sanup",
+      "names": {
+        "ko": "광학기기산업기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "광학",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "산업기사",
+        "grade": "산업기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 16,
+          "bachelorDegree": 24,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 32,
+        "url": "../gwanghak-sanup.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "uigong-gisa",
+      "names": {
+        "ko": "의공기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "의공",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "기사",
+        "grade": "기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 20,
+          "bachelorDegree": 30,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 33,
+        "url": "../uigong-gisa.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    },
+    {
+      "id": "uigong-sanup",
+      "names": {
+        "ko": "의공산업기사",
+        "en": null
+      },
+      "officialQualificationCode": null,
+      "classification": {
+        "category": "전기·전자",
+        "subcategory": "의공",
+        "legacyJobClassificationNumber": "01"
+      },
+      "qualification": {
+        "type": "산업기사",
+        "grade": "산업기사"
+      },
+      "status": "active",
+      "statusNotes": null,
+      "administeringOrganization": null,
+      "eligibilityRequirements": null,
+      "examination": {
+        "written": {
+          "subjects": null,
+          "method": null
+        },
+        "practical": {
+          "subjects": null,
+          "method": null
+        }
+      },
+      "fees": {
+        "currency": "KRW",
+        "written": null,
+        "practical": null
+      },
+      "examinationSchedules": null,
+      "passRatesByYear": null,
+      "academicCreditRecognition": {
+        "legacyValues": {
+          "associateDegree": 16,
+          "bachelorDegree": 24,
+          "unit": "학점",
+          "sourceId": "legacy_electric_certificates_csv",
+          "verificationStatus": "legacy_unverified"
+        },
+        "currentOfficial": null
+      },
+      "relatedAcademicMajors": null,
+      "officialSourceUrls": null,
+      "sourcePublicationDates": null,
+      "lastVerifiedDate": null,
+      "legacy": {
+        "sourceRow": 34,
+        "url": "../uigong-sanup.html",
+        "jobClassificationNumber": "01"
+      },
+      "featured": false,
+      "verification": {
+        "overall": "legacy_unverified",
+        "fields": {
+          "names.ko": "legacy_source",
+          "names.en": "not_available",
+          "officialQualificationCode": "not_verified",
+          "classification.category": "legacy_source",
+          "classification.subcategory": "legacy_source",
+          "classification.legacyJobClassificationNumber": "legacy_source",
+          "qualification.type": "derived_from_legacy_name",
+          "qualification.grade": "derived_from_legacy_name",
+          "status": "derived_from_legacy_name",
+          "administeringOrganization": "not_verified",
+          "eligibilityRequirements": "not_verified",
+          "examination": "not_verified",
+          "fees": "not_verified",
+          "examinationSchedules": "not_verified",
+          "passRatesByYear": "not_verified",
+          "academicCreditRecognition.legacyValues": "legacy_unverified",
+          "academicCreditRecognition.currentOfficial": "not_verified",
+          "relatedAcademicMajors": "not_verified",
+          "officialSourceUrls": "not_verified",
+          "sourcePublicationDates": "not_verified",
+          "lastVerifiedDate": "not_verified",
+          "legacy.url": "legacy_source",
+          "legacy.jobClassificationNumber": "legacy_source"
+        }
+      }
+    }
+  ]
+}
