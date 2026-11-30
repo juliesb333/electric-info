@@ -1,7 +1,7 @@
 {
-  "description": "I can’t determine the app’s purpose or audience from this request; it describes project setup and deployment verification rather than application functionality.",
+  "description": "시험 정보와 학점 인정을 한곳에서 탐색하고 비교하는 한국 자격증 정보 포털 CertPath",
   "robots": {
-    "index": false
+    "index": true
   },
   "accessibility": {
     "addBypassLinks": false,

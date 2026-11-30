@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="분야, 자격 등급, 학점 인정 여부로 자격증을 검색하고 비교하세요.">
+  <title>자격증 탐색 | CertPath</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="explorer" data-base=".">
+  <header class="site-header" data-header></header>
+  <main id="main">
+    <section class="page-hero"><div class="container"><h1>자격증 탐색</h1><p>관심 분야와 조건을 선택해 나에게 필요한 자격증을 찾아보세요.</p></div></section>
+    <section class="directory">
+      <div class="container">
+        <label class="directory-search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><span class="visually-hidden">키워드 검색</span><input id="directory-query" type="search" placeholder="자격증 이름, 분야, 등급 검색" autocomplete="off"></label>
+        <div class="directory-layout">
+          <aside class="filter-panel" id="filter-panel" aria-label="검색 필터">
+            <div class="filter-header"><strong>필터</strong><button class="clear-button" id="clear-filters" type="button">전체 초기화</button><button class="close-filter" id="close-filter" type="button" aria-label="필터 닫기">×</button></div>
+            <fieldset class="filter-group"><legend>분야</legend>
+              <label class="check-row"><input type="checkbox" name="category" value="electric"> 전기·전자</label>
+              <label class="check-row"><input type="checkbox" name="category" value="unavailable"> 기타 분야</label>
+              <span class="filter-note">기타 분야 콘텐츠는 검증 후 공개됩니다.</span>
+            </fieldset>
+            <fieldset class="filter-group"><legend>자격 등급</legend>
+              <label class="check-row"><input type="checkbox" name="type" value="기사"> 기사</label>
+              <label class="check-row"><input type="checkbox" name="type" value="산업기사"> 산업기사</label>
+              <label class="check-row"><input type="checkbox" name="type" value="기능장"> 기능장</label>
+              <label class="check-row"><input type="checkbox" name="type" value="기술사"> 기술사</label>
+            </fieldset>
+            <fieldset class="filter-group"><legend>학점 인정 정보</legend><label class="check-row"><input type="checkbox" name="credit" value="yes"> 기존 학점 자료 있음</label></fieldset>
+            <fieldset class="filter-group"><legend>시행 상태</legend><label class="check-row"><input type="checkbox" name="status" value="active"> 시행 중</label><label class="check-row"><input type="checkbox" name="status" value="discontinued"> 폐지</label></fieldset>
+          </aside>
+          <div>
+            <div class="results-toolbar"><div><button class="button button-ghost mobile-filter-button" id="mobile-filter" type="button">필터 열기</button><strong id="result-count">0개의 자격증</strong></div><label><span class="visually-hidden">정렬</span><select id="sort"><option value="name">이름순</option><option value="type">등급순</option></select></label></div>
+            <div class="result-list" id="result-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" data-footer></footer>
+  <div class="comparison-tray" id="comparison-tray" aria-live="polite"></div>
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+  <script>
+    const queryInput = document.querySelector("#directory-query");
+    const list = document.querySelector("#result-list");
+    const count = document.querySelector("#result-count");
+    const filterPanel = document.querySelector("#filter-panel");
+    const params = new URLSearchParams(location.search);
+    queryInput.value = params.get("query") || "";
+    if (params.get("category") === "electric") document.querySelector('[name="category"][value="electric"]').checked = true;
+    if (params.get("category") && params.get("category") !== "electric") document.querySelector('[name="category"][value="unavailable"]').checked = true;
+    if (params.get("credit") === "yes") document.querySelector('[name="credit"]').checked = true;
+
+    function checked(name) { return [...document.querySelectorAll(`[name="${name}"]:checked`)].map(i => i.value); }
+    function renderExplorer() {
+      const query = queryInput.value.trim().toLowerCase();
+      const categories = checked("category");
+      const types = checked("type");
+      const statuses = checked("status");
+      const wantsUnavailable = categories.includes("unavailable");
+      let results = window.CERTPATH_DATA.certifications.filter(cert => {
+        const matchesQuery = !query || [cert.name, cert.category, cert.field, cert.type].some(value => value.toLowerCase().includes(query));
+        const matchesCategory = !categories.length || (categories.includes("electric") && cert.category === "전기·전자");
+        const matchesType = !types.length || types.includes(cert.type);
+        const matchesStatus = !statuses.length || statuses.includes(cert.status);
+        return matchesQuery && matchesCategory && matchesType && matchesStatus && !wantsUnavailable;
+      });
+      if (document.querySelector("#sort").value === "name") results.sort((a,b) => a.name.localeCompare(b.name, "ko"));
+      else results.sort((a,b) => a.type.localeCompare(b.type, "ko"));
+      count.textContent = `${results.length}개의 자격증`;
+      list.innerHTML = results.length ? results.map(renderCertCard).join("") : `<div class="empty-state"><span class="empty-icon">${icon("search")}</span><h2>${wantsUnavailable ? "아직 검증된 콘텐츠를 준비 중이에요" : "검색 결과가 없어요"}</h2><p>${wantsUnavailable ? "완성된 공식 자료부터 순차적으로 공개하겠습니다." : "검색어나 필터 조건을 변경해 보세요."}</p><button class="button button-secondary" type="button" id="empty-clear">필터 초기화</button></div>`;
+      const selected = getComparison().map(id => window.CERTPATH_DATA.certifications.find(c => c.id === id)).filter(Boolean);
+      const tray = document.querySelector("#comparison-tray");
+      tray.className = "comparison-tray" + (selected.length ? " show" : "");
+      tray.innerHTML = selected.length ? `<strong>${selected.length}/3 선택</strong><div class="tray-items">${selected.map(c => `<span class="tray-chip">${c.name}</span>`).join("")}</div><a class="button" href="comparison.html">비교하기</a>` : "";
+    }
+    function clearAll() {
+      queryInput.value = "";
+      document.querySelectorAll('.filter-panel input').forEach(input => input.checked = false);
+      renderExplorer();
+    }
+    queryInput.addEventListener("input", renderExplorer);
+    document.querySelectorAll(".filter-panel input").forEach(input => input.addEventListener("change", renderExplorer));
+    document.querySelector("#sort").addEventListener("change", renderExplorer);
+    document.querySelector("#clear-filters").addEventListener("click", clearAll);
+    document.querySelector("#mobile-filter").addEventListener("click", () => filterPanel.classList.toggle("open"));
+    document.querySelector("#close-filter").addEventListener("click", () => filterPanel.classList.remove("open"));
+    list.addEventListener("click", event => { if (event.target.closest("#empty-clear")) clearAll(); });
+    window.refreshPage = renderExplorer;
+    document.addEventListener("comparisonchange", renderExplorer);
+    renderExplorer();
+  </script>
+</body>
+</html>

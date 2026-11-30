@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="자격증 시험 정보와 학점은행제 인정 정보를 탐색하고 비교하는 한국 자격증 정보 포털 CertPath">
+  <title>CertPath | 나에게 맞는 자격증 찾기</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="home" data-base=".">
+  <header class="site-header" data-header></header>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <span class="hero-label">자격증 선택을 위한 가장 쉬운 출발점</span>
+        <h1>나에게 맞는 자격증을<br>찾아보세요.</h1>
+        <p>시험 정보부터 학점 인정까지, 필요한 자격증 정보를 한곳에서 확인하세요.</p>
+        <form class="hero-search" action="explorer.html" method="get">
+          <span id="search-label" class="visually-hidden">자격증 검색</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+          <input name="query" aria-labelledby="search-label" placeholder="자격증 이름이나 관심 분야를 검색해 보세요" autocomplete="off">
+          <button class="button button-primary" type="submit"><span>검색하기</span></button>
+        </form>
+        <div class="suggestions"><span>추천 검색</span><a href="explorer.html?query=전기기사">전기기사</a><a href="explorer.html?query=산업기사">산업기사</a><a href="explorer.html?credit=yes">학점 인정</a></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="category-title">
+      <div class="container">
+        <div class="section-heading"><div><span class="section-label">분야별 탐색</span><h2 id="category-title">관심 분야에서 시작하세요</h2><p>현재는 전기·전자 분야의 기존 자료를 우선 제공하며, 다른 분야는 검증 후 순차 공개합니다.</p></div></div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-white" aria-labelledby="recommended-title">
+      <div class="container">
+        <div class="section-heading"><div><span class="section-label">추천 자격증</span><h2 id="recommended-title">많이 찾는 전기·전자 자격증</h2><p>기존 자료가 있는 자격증부터 비교하고 상세 정보를 확인해 보세요.</p></div><a class="text-link" href="explorer.html">전체 자격증 보기 <span aria-hidden="true">→</span></a></div>
+        <div class="cert-grid" id="recommended-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container split-feature">
+        <article class="feature-panel blue">
+          <div class="mini-comparison" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3v18M16 3v18M3 8h10M11 16h10"></path></svg></div>
+          <h2>고민되는 자격증,<br>한눈에 비교하세요</h2>
+          <p>최대 3개의 자격증을 담아 등급, 시험 정보, 인정 학점과 활용 분야를 나란히 살펴볼 수 있습니다.</p>
+          <a class="button" href="comparison.html">자격증 비교하기</a>
+        </article>
+        <article class="feature-panel" id="credit-bank">
+          <div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14Z"></path><path d="M8 7h8M8 11h6"></path></svg></div>
+          <h2>학점은행제 인정 정보도<br>놓치지 마세요</h2>
+          <p>보유 자격증이 전문학사·학사 과정에서 어떻게 인정되는지 기존 자료를 바탕으로 확인하고, 공식 기관에서 최종 검증할 수 있습니다.</p>
+          <a class="button button-secondary" href="explorer.html?credit=yes">학점 인정 자격증 보기</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-white" id="guides" aria-labelledby="guide-title">
+      <div class="container">
+        <div class="section-heading"><div><span class="section-label">취득 가이드</span><h2 id="guide-title">자격증 준비에 필요한 기본 지식</h2><p>처음 준비하는 분도 이해하기 쉬운 핵심 주제를 모았습니다. 상세 콘텐츠는 공식 자료 검증 후 순차 공개합니다.</p></div></div>
+        <div class="guide-grid">
+          <article class="guide-card"><span class="guide-number">GUIDE 01</span><h3>학점은행제 자격증<br>학점 인정 방법</h3><p>전공과 학위 과정에 따라 달라지는 인정 기준을 확인하는 방법</p><a class="text-link" href="#credit-bank">핵심 정보 보기 →</a></article>
+          <article class="guide-card"><span class="guide-number">GUIDE 02</span><h3>기사와 산업기사의<br>차이점</h3><p>등급별 특징과 자격증 선택 전 확인해야 할 항목</p><a class="text-link" href="explorer.html?query=기사">관련 자격증 보기 →</a></article>
+          <article class="guide-card"><span class="guide-number">GUIDE 03</span><h3>전기 분야 자격증<br>취득 순서</h3><p>현재 제공되는 전기 자격증을 등급별로 탐색하는 방법</p><a class="text-link" href="explorer.html?category=electric">목록 살펴보기 →</a></article>
+          <article class="guide-card"><span class="guide-number">GUIDE 04</span><h3>비전공자를 위한<br>자격증 준비 가이드</h3><p>응시 자격과 공식 시험 정보를 안전하게 확인하는 순서</p><a class="text-link" href="certifications/electric-engineer.html#eligibility">확인 항목 보기 →</a></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" data-footer></footer>
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+  <script>
+    const { categories, certifications } = window.CERTPATH_DATA;
+    const categoryGrid = document.querySelector("#category-grid");
+    categoryGrid.innerHTML = categories.map(category => {
+      const href = category.available ? `explorer.html?category=${category.id}` : "explorer.html?category=" + category.id;
+      return `<a class="category-card ${category.available ? "available" : "disabled"}" href="${href}"><span class="category-icon">${icon(category.icon)}</span><span><strong>${category.name}</strong><small>${category.available ? "12개 자료 확인" : "자료 준비 중"}</small></span></a>`;
+    }).join("");
+    function renderHomeCards() {
+      document.querySelector("#recommended-grid").innerHTML = certifications.filter(c => c.featured).map(renderCertCard).join("");
+    }
+    window.refreshPage = renderHomeCards;
+    document.addEventListener("comparisonchange", renderHomeCards);
+    renderHomeCards();
+  </script>
+</body>
+</html>

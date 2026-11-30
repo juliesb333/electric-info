@@ -1,9 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-python3 generate_pages.py
-[[ -d "docs" ]] || {
-  echo "Expected build output at docs" >&2
+[[ -f "certpath/index.html" ]] || {
+  echo "Expected static site entry at certpath/index.html" >&2
   exit 1
 }
-figma make deploy --build-dir "docs"
+figma make deploy --build-dir "certpath"
