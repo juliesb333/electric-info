@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import json
+import socket
+import ssl
 import sys
 import tempfile
 import unittest
@@ -28,6 +30,7 @@ from qnet_api import (  # noqa: E402
     QNetError,
     ResponseValidationError,
     TransportSecurityError,
+    describe_transport_failure,
     normalize_yyyymmdd,
     parse_api_xml,
     sanitize_text,
@@ -276,6 +279,60 @@ class CredentialSafetyTests(unittest.TestCase):
         with self.assertRaises(QNetError):
             client._open(request)
         self.assertEqual(len(attempts), 3)
+
+    def test_http_522_diagnostic_identifies_upstream_timeout(self):
+        error = urllib.error.HTTPError(
+            "https://example.invalid/getList?serviceKey=do-not-log",
+            522,
+            "mock origin timeout",
+            {"Server": "cloudflare", "Retry-After": "120"},
+            None,
+        )
+        diagnostic = describe_transport_failure(
+            error,
+            "https://example.invalid/getList?serviceKey=do-not-log",
+            3,
+        )
+        self.assertIn("layer=http", diagnostic)
+        self.assertIn("HTTP status 522", diagnostic)
+        self.assertIn("upstream origin connection timed out", diagnostic)
+        self.assertIn("server=cloudflare", diagnostic)
+        self.assertNotIn("do-not-log", diagnostic)
+        self.assertNotIn("serviceKey", diagnostic)
+
+    def test_dns_failure_is_identified(self):
+        error = urllib.error.URLError(
+            socket.gaierror(-2, "mock name lookup failure")
+        )
+        diagnostic = describe_transport_failure(
+            error, "https://example.invalid/getList", 1
+        )
+        self.assertIn("layer=dns", diagnostic)
+
+    def test_tcp_refusal_is_identified(self):
+        error = urllib.error.URLError(
+            ConnectionRefusedError("mock refusal")
+        )
+        diagnostic = describe_transport_failure(
+            error, "https://example.invalid/getList", 1
+        )
+        self.assertIn("layer=tcp", diagnostic)
+
+    def test_tls_certificate_failure_is_identified(self):
+        error = urllib.error.URLError(
+            ssl.SSLCertVerificationError("mock certificate failure")
+        )
+        diagnostic = describe_transport_failure(
+            error, "https://example.invalid/getList", 1
+        )
+        self.assertIn("layer=tls-certificate", diagnostic)
+
+    def test_timeout_is_identified(self):
+        error = urllib.error.URLError(TimeoutError("mock timeout"))
+        diagnostic = describe_transport_failure(
+            error, "https://example.invalid/getList", 1
+        )
+        self.assertIn("layer=connection-or-read-timeout", diagnostic)
 
 
 if __name__ == "__main__":

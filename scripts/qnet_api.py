@@ -6,6 +6,8 @@ from __future__ import annotations
 import json
 import os
 import re
+import socket
+import ssl
 import tempfile
 import time
 import urllib.error
@@ -172,6 +174,63 @@ def sanitize_xml(raw_xml: bytes, secrets: Iterable[str]) -> bytes:
     return text.encode("utf-8")
 
 
+def safe_endpoint(url: str) -> str:
+    """Return a diagnostic URL with userinfo, query, and fragment removed."""
+    parsed = urllib.parse.urlsplit(url)
+    host = parsed.hostname or "unknown-host"
+    if parsed.port:
+        host = f"{host}:{parsed.port}"
+    path = parsed.path or "/"
+    return urllib.parse.urlunsplit((parsed.scheme, host, path, "", ""))
+
+
+def describe_transport_failure(
+    exc: BaseException, operation_url: str, attempts: int
+) -> str:
+    """Classify a transport failure without exposing request parameters."""
+    endpoint = safe_endpoint(operation_url)
+    prefix = f"endpoint={endpoint}; attempts={attempts}"
+
+    if isinstance(exc, urllib.error.HTTPError):
+        server = (exc.headers.get("Server") or "unspecified").strip()
+        retry_after = (exc.headers.get("Retry-After") or "").strip()
+        detail = f"HTTP status {exc.code}; server={server}"
+        if retry_after:
+            detail += f"; retry-after={retry_after}"
+        if exc.code == 522:
+            detail += (
+                "; HTTPS gateway reached, but its upstream origin "
+                "connection timed out"
+            )
+        return f"{prefix}; layer=http; {detail}"
+
+    reason = exc.reason if isinstance(exc, urllib.error.URLError) else exc
+    if isinstance(reason, socket.gaierror):
+        layer = "dns"
+        detail = "DNS resolution failed"
+    elif isinstance(reason, ssl.SSLCertVerificationError):
+        layer = "tls-certificate"
+        detail = "TLS certificate validation failed"
+    elif isinstance(reason, ssl.SSLError):
+        layer = "tls-handshake"
+        detail = "TLS negotiation failed"
+    elif isinstance(reason, ConnectionRefusedError):
+        layer = "tcp"
+        detail = "TCP connection was refused"
+    elif isinstance(reason, (TimeoutError, socket.timeout)):
+        layer = "connection-or-read-timeout"
+        detail = "connection or response timed out"
+    elif isinstance(reason, OSError):
+        layer = "tcp-or-os"
+        detail = f"operating-system transport error ({type(reason).__name__})"
+        if reason.errno is not None:
+            detail += f"; errno={reason.errno}"
+    else:
+        layer = "transport"
+        detail = f"transport error ({type(reason).__name__})"
+    return f"{prefix}; layer={layer}; {detail}"
+
+
 def normalize_yyyymmdd(value: str | None) -> tuple[str | None, str | None]:
     if value is None or not value.strip():
         return None, None
@@ -246,6 +305,7 @@ class QNetClient:
 
     def _open(self, request: urllib.request.Request) -> bytes:
         last_error: Exception | None = None
+        operation_url = request.full_url
         for attempt in range(self.retries + 1):
             self.rate_limiter.wait()
             try:
@@ -269,7 +329,10 @@ class QNetClient:
                     self.sleeper(min(2**attempt, 4))
                     continue
                 raise QNetError(
-                    f"Q-Net request failed with HTTP {exc.code}."
+                    "Q-Net request failed: "
+                    + describe_transport_failure(
+                        exc, operation_url, attempt + 1
+                    )
                 ) from exc
             except (urllib.error.URLError, TimeoutError, OSError) as exc:
                 last_error = exc
@@ -277,11 +340,18 @@ class QNetClient:
                     self.sleeper(min(2**attempt, 4))
                     continue
                 raise QNetError(
-                    f"Q-Net request failed after {attempt + 1} attempts "
-                    f"({type(exc).__name__})."
+                    "Q-Net request failed: "
+                    + describe_transport_failure(
+                        exc, operation_url, attempt + 1
+                    )
                 ) from exc
         raise QNetError(
-            f"Q-Net request failed ({type(last_error).__name__})."
+            "Q-Net request failed: "
+            + describe_transport_failure(
+                last_error or RuntimeError("unknown failure"),
+                operation_url,
+                self.retries + 1,
+            )
         )
 
     def verify_https_support(self, operation_url: str) -> None:
@@ -307,7 +377,8 @@ class QNetClient:
             )
             if not secure_client_error:
                 raise TransportSecurityError(
-                    "Q-Net HTTPS preflight failed; no credentialed request was sent."
+                    "Q-Net HTTPS preflight failed; no credentialed request "
+                    f"was sent. {exc}"
                 ) from exc
         self._secure_operations.add(operation_url)
 

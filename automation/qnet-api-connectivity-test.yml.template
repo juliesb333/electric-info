@@ -41,6 +41,9 @@ jobs:
       - name: Run offline integration tests
         run: python -m unittest discover -s tests -p "test_*.py" -v
 
+      - name: Probe approved HTTPS endpoints without credentials
+        run: python scripts/probe_qnet_connectivity.py --retries 0
+
       - name: Fetch official qualification list
         run: |
           mkdir -p artifacts/qnet/samples
