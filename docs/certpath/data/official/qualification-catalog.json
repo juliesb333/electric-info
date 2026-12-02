@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "not_retrieved",
+  "source": {
+    "provider": "한국산업인력공단",
+    "service": "InquiryListNationalQualifcationSVC",
+    "operation": "getList",
+    "endpoint": "https://openapi.q-net.or.kr/api/service/rest/InquiryListNationalQualifcationSVC/getList",
+    "lastSuccessfulRetrieval": null
+  },
+  "recordCount": null,
+  "records": null
+}

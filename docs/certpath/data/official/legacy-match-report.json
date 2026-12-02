@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "not_retrieved",
+  "policy": {
+    "automaticMatch": "exact_normalized_name_only",
+    "fuzzyMatchingEnabled": false,
+    "missingFromApiImpliesDiscontinued": false
+  },
+  "summary": {
+    "legacyCount": 33,
+    "matchedCount": null,
+    "unmatchedCount": null,
+    "ambiguousCount": null
+  },
+  "matched": null,
+  "unmatched": null,
+  "ambiguous": null,
+  "catalogConflicts": null,
+  "lastSuccessfulRetrieval": null
+}

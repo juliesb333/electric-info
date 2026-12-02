@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- OFFLINE MOCK: provider-side API error. -->
+<response>
+  <header>
+    <resultCode>99</resultCode>
+    <resultMsg>MOCK PROVIDER ERROR</resultMsg>
+  </header>
+  <body />
+</response>

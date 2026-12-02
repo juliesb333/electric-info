@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- OFFLINE MOCK: duplicate code and normalized name conflicts. -->
+<response>
+  <header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header>
+  <body>
+    <items>
+      <item><jmcd>0001</jmcd><jmfldnm>중복 기사</jmfldnm></item>
+      <item><jmcd>0001</jmcd><jmfldnm>중복기사</jmfldnm></item>
+    </items>
+  </body>
+</response>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- OFFLINE MOCK: labeled amounts can be extracted unambiguously. -->
+<response>
+  <header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header>
+  <body>
+    <items>
+      <item>
+        <jmfldnm>전기기사</jmfldnm>
+        <infogb>응시수수료</infogb>
+        <contents>필기 응시료 19,400원 / 실기 응시료 22,600원</contents>
+      </item>
+    </items>
+  </body>
+</response>

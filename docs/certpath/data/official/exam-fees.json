@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "not_retrieved",
+  "source": {
+    "provider": "한국산업인력공단",
+    "service": "InquiryTestInformationNTQSVC",
+    "operation": "getFeeList",
+    "endpoint": "https://openapi.q-net.or.kr/api/service/rest/InquiryTestInformationNTQSVC/getFeeList",
+    "lastSuccessfulRetrieval": null
+  },
+  "qualification": null,
+  "recordCount": null,
+  "records": null
+}

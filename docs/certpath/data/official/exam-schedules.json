@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "not_retrieved",
+  "source": {
+    "provider": "한국산업인력공단",
+    "service": "InquiryTestInformationNTQSVC",
+    "operation": "getJMList",
+    "endpoint": "https://openapi.q-net.or.kr/api/service/rest/InquiryTestInformationNTQSVC/getJMList",
+    "lastSuccessfulRetrieval": null
+  },
+  "qualification": null,
+  "recordCount": null,
+  "records": null,
+  "warnings": null,
+  "missingScheduleDoesNotImplyDiscontinued": true
+}

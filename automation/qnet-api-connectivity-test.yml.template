@@ -1,0 +1,136 @@
+# Inactive template. Copy to
+# .github/workflows/qnet-api-connectivity-test.yml only after the connected
+# GitHub integration has workflow-write permission.
+name: Q-Net API connectivity test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: qnet-api-connectivity-test
+  cancel-in-progress: false
+
+jobs:
+  connectivity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      DATA_GO_KR_API_KEY: ${{ secrets.DATA_GO_KR_API_KEY }}
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Confirm secret is configured
+        shell: bash
+        run: |
+          if [[ -z "${DATA_GO_KR_API_KEY}" ]]; then
+            echo "DATA_GO_KR_API_KEY is not configured." >&2
+            exit 1
+          fi
+          echo "API credential is configured; value will not be printed."
+
+      - name: Run offline integration tests
+        run: python -m unittest discover -s tests -p "test_*.py" -v
+
+      - name: Fetch official qualification list
+        run: |
+          mkdir -p artifacts/qnet/samples
+          python scripts/fetch_qualification_list.py \
+            --output artifacts/qnet/qualification-catalog.json \
+            --sample-xml artifacts/qnet/samples/qualification-list.xml
+
+      - name: Validate and match legacy qualifications
+        run: |
+          python scripts/validate_data.py \
+            --catalog artifacts/qnet/qualification-catalog.json \
+            --legacy-csv electric_certificates.csv \
+            --match-report artifacts/qnet/legacy-match-report.json
+
+      - name: Find official code for 전기기사
+        id: electric
+        shell: bash
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          from pathlib import Path
+
+          report = json.loads(
+              Path("artifacts/qnet/legacy-match-report.json").read_text(
+                  encoding="utf-8"
+              )
+          )
+          matches = [
+              item for item in report["matched"]
+              if item["legacyName"] == "전기기사"
+          ]
+          if len(matches) != 1:
+              raise SystemExit(
+                  "전기기사 did not have one unambiguous exact-name match."
+              )
+          print(f"jmcd={matches[0]['officialQualificationCode']}")
+          PY
+
+      - name: Fetch 전기기사 schedules and fees
+        run: |
+          python scripts/fetch_exam_information.py \
+            --jmcd "${{ steps.electric.outputs.jmcd }}" \
+            --qualification-name "전기기사" \
+            --output-dir artifacts/qnet \
+            --schedule-sample-xml artifacts/qnet/samples/electric-schedules.xml \
+            --fee-sample-xml artifacts/qnet/samples/electric-fees.xml
+
+      - name: Validate examination data
+        run: |
+          python scripts/validate_data.py \
+            --catalog artifacts/qnet/qualification-catalog.json \
+            --legacy-csv electric_certificates.csv \
+            --match-report artifacts/qnet/legacy-match-report.json \
+            --schedules artifacts/qnet/exam-schedules.json \
+            --fees artifacts/qnet/exam-fees.json
+
+      - name: Print sanitized summary
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          catalog = json.loads(
+              Path("artifacts/qnet/qualification-catalog.json").read_text()
+          )
+          report = json.loads(
+              Path("artifacts/qnet/legacy-match-report.json").read_text()
+          )
+          schedules = json.loads(
+              Path("artifacts/qnet/exam-schedules.json").read_text()
+          )
+          fees = json.loads(
+              Path("artifacts/qnet/exam-fees.json").read_text()
+          )
+          print(
+              "Sanitized Q-Net summary: "
+              f"catalog={catalog['recordCount']}, "
+              f"legacyMatched={report['summary']['matchedCount']}, "
+              f"legacyUnmatched={report['summary']['unmatchedCount']}, "
+              f"legacyAmbiguous={report['summary']['ambiguousCount']}, "
+              f"electricSchedules={schedules['recordCount']}, "
+              f"electricFeeRecords={fees['recordCount']}."
+          )
+          print("Estimated credentialed requests: 3-5; daily quota: 1,000.")
+          PY
+
+      - name: Upload sanitized connectivity artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: qnet-connectivity-sanitized
+          path: artifacts/qnet/
+          if-no-files-found: error
+          retention-days: 14

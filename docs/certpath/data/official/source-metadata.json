@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "not_retrieved",
+  "lastSuccessfulRetrieval": null,
+  "sources": [
+    {
+      "provider": "한국산업인력공단",
+      "service": "InquiryListNationalQualifcationSVC",
+      "operation": "getList",
+      "transportRequired": "https",
+      "parameterCasing": {
+        "serviceKey": "requires authenticated confirmation"
+      }
+    },
+    {
+      "provider": "한국산업인력공단",
+      "service": "InquiryTestInformationNTQSVC",
+      "operations": ["getJMList", "getFeeList"],
+      "transportRequired": "https",
+      "parameterCasing": {
+        "qualificationCode": "jmCd",
+        "observedWithCredentialFreeProbe": true
+      }
+    }
+  ]
+}

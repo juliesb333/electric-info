@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- OFFLINE MOCK: successful fee operation without a fee value. -->
+<response>
+  <header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header>
+  <body>
+    <items>
+      <item>
+        <jmfldnm>모의자격</jmfldnm>
+        <infogb>안내</infogb>
+        <contents />
+      </item>
+    </items>
+  </body>
+</response>

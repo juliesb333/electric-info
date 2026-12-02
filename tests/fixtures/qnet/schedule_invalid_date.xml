@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- OFFLINE MOCK: invalid date must be retained raw and reported. -->
+<response>
+  <header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header>
+  <body>
+    <items>
+      <item>
+        <jmfldnm>전기기사</jmfldnm>
+        <implplannm>모의 일정</implplannm>
+        <docregstartdt>20270230</docregstartdt>
+      </item>
+    </items>
+  </body>
+</response>

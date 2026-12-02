@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- OFFLINE MOCK: successful qualification list with a leading-zero code. -->
+<response>
+  <header>
+    <resultCode>00</resultCode>
+    <resultMsg>NORMAL SERVICE.</resultMsg>
+  </header>
+  <body>
+    <items>
+      <item>
+        <jmcd>0012</jmcd>
+        <jmfldnm>모의영선기사</jmfldnm>
+        <qualgbcd>T</qualgbcd>
+        <qualgbnm>국가기술자격</qualgbnm>
+        <seriescd>03</seriescd>
+        <seriesnm>기사</seriesnm>
+        <obligfldcd>20</obligfldcd>
+        <obligfldnm>전기·전자</obligfldnm>
+        <mdobligfldcd>201</mdobligfldcd>
+        <mdobligfldnm>전기</mdobligfldnm>
+      </item>
+      <item>
+        <jmcd>1150</jmcd>
+        <jmfldnm>전기기사</jmfldnm>
+        <qualgbcd>T</qualgbcd>
+        <qualgbnm>국가기술자격</qualgbnm>
+        <seriescd>03</seriescd>
+        <seriesnm>기사</seriesnm>
+        <obligfldcd>20</obligfldcd>
+        <obligfldnm>전기·전자</obligfldnm>
+        <mdobligfldcd>214</mdobligfldcd>
+        <mdobligfldnm>전기</mdobligfldnm>
+      </item>
+    </items>
+  </body>
+</response>
